@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillBloom - Deployment Guide</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .step {
+            background: #f5f5f5;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+        .code {
+            background: #333;
+            color: #fff;
+            padding: 10px;
+            border-radius: 3px;
+            font-family: monospace;
+        }
+        .success {
+            background: #d4edda;
+            color: #155724;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>🚀 SkillBloom Deployment Guide</h1>
+    
+    <div class="success">
+        <strong>✅ Build Successful!</strong><br>
+        Your SkillBloom project has been built successfully and is ready for deployment.
+    </div>
+
+    <h2>Deployment Options:</h2>
+
+    <div class="step">
+        <h3>Option 1: Netlify (Recommended)</h3>
+        <ol>
+            <li>Go to <a href="https://netlify.com" target="_blank">netlify.com</a></li>
+            <li>Sign up/Login with GitHub</li>
+            <li>Drag and drop the <code>dist</code> folder to deploy</li>
+            <li>Your site will be live instantly!</li>
+        </ol>
+    </div>
+
+    <div class="step">
+        <h3>Option 2: Vercel</h3>
+        <ol>
+            <li>Go to <a href="https://vercel.com" target="_blank">vercel.com</a></li>
+            <li>Sign up/Login with GitHub</li>
+            <li>Import your project</li>
+            <li>Set build command: <code>npm run build</code></li>
+            <li>Set output directory: <code>dist</code></li>
+        </ol>
+    </div>
+
+    <div class="step">
+        <h3>Option 3: GitHub Pages</h3>
+        <ol>
+            <li>Push your code to GitHub</li>
+            <li>Go to Settings → Pages</li>
+            <li>Select source: Deploy from a branch</li>
+            <li>Select branch: main</li>
+            <li>Select folder: /docs (copy dist contents to docs)</li>
+        </ol>
+    </div>
+
+    <div class="step">
+        <h3>Option 4: Local Testing</h3>
+        <p>To test locally before deploying:</p>
+        <div class="code">npm run preview</div>
+        <p>This will serve your built files locally for testing.</p>
+    </div>
+
+    <h2>📁 Your Built Files:</h2>
+    <p>The following files are ready for deployment:</p>
+    <ul>
+        <li><code>dist/index.html</code> - Main HTML file</li>
+        <li><code>dist/assets/</code> - CSS and JavaScript files</li>
+        <li><code>dist/SkillBloom_Logo_No_Grid.png</code> - Logo file</li>
+    </ul>
+
+    <div class="success">
+        <strong>🎉 Ready to Deploy!</strong><br>
+        Choose any of the options above to get your SkillBloom website live on the internet!
+    </div>
+</body>
+</html> 
